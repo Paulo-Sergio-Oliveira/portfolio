@@ -14,6 +14,7 @@ export const publications: Publication[] = [
       en: 'Controlled experiment comparing Claude Opus 5.5, Gemini 4 Neon, and GPT-6 Astra in generating microservice architectures from textual requirements, evaluating shared services, responsibility duplication, and requirement traceability.',
     },
     tags: ['Microsserviços', 'Reuso de Software', 'LLMs', 'Engenharia Empírica'],
+    pdfUrl: '/papers/reuso-llm-microsservicos.pdf',
     artifactUrl: 'https://github.com/Paulo-Sergio-Oliveira/reuso-llm-microsservicos',
     artifactLabel: {
       pt: 'Artefatos & Dados (GitHub)',
@@ -33,6 +34,7 @@ export const publications: Publication[] = [
       en: 'Systematic review and multidimensional taxonomy (environmental, technical, economic, and social) consolidating indicators such as operational energy consumption, carbon intensity, monetary cost per useful outcome, and AI-generated code correctness.',
     },
     tags: ['GreenAI', 'Sustentabilidade de Software', 'LLMs', 'Métricas'],
+    pdfUrl: '/papers/metricas-sustentabilidade-llm.pdf',
     artifactUrl: 'https://doi.org/10.5281/zenodo.22857864',
     artifactLabel: {
       pt: 'Dataset Publicado (Zenodo)',
@@ -52,5 +54,11 @@ export const publications: Publication[] = [
       en: 'Mathematical formalization, loop-invariant correctness proofs, and empirical evaluation in Python demonstrating the asymptotic leap from O(n²) to O(n log n) using Sweep Line and Priority Queue (scaling up to 67 million elements).',
     },
     tags: ['Algoritmos', 'Estruturas de Dados', 'Geometria Computacional', 'Python'],
+    pdfUrl: '/papers/problema-do-skyline.pdf',
+    artifactUrl: 'https://github.com/Paulo-Sergio-Oliveira/skyline-problem',
+    artifactLabel: {
+      pt: 'Artefatos & Dados (GitHub)',
+      en: 'Artifacts & Data (GitHub)',
+    },
   },
 ];

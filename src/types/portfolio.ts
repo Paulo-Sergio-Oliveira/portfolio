@@ -12,7 +12,7 @@ export interface Project {
   id: string;
   title: string;
   subtitle: LocalizedText;
-  category: Exclude<ProjectCategory, 'all'>;
+  categories: Exclude<ProjectCategory, 'all'>[]; 
   featured: boolean;
   summary: LocalizedText;
   challenge: LocalizedText;
@@ -22,8 +22,8 @@ export interface Project {
     en: string[];
   };
   technologies: string[];
-  repoUrl?: string;       // Opcional: se ausente, exibe badge de repositório privado
-  liveUrl?: string;       // Opcional: link de deploy ou demonstração
+  repoUrl?: string;
+  liveUrl?: string;
   isPrivateRepo?: boolean;
   image?: string;
 }
@@ -35,6 +35,7 @@ export interface Publication {
   year: string;
   abstract: LocalizedText;
   tags: string[];
+  pdfUrl?: string;
   artifactUrl?: string;
   artifactLabel?: LocalizedText;
 }

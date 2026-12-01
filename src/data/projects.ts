@@ -3,41 +3,41 @@ import type { Project } from '../types/portfolio';
 export const projects: Project[] = [
   {
     id: 'nordtf',
-    title: 'NorDTF — Plataforma de Personalização & E-commerce',
+    title: 'NorDTF — API & Arquitetura de E-commerce DTF',
     subtitle: {
-      pt: 'Estúdio interativo de estamparia DTF e vendas em lote',
-      en: 'Interactive DTF printing studio and bulk e-commerce platform',
+      pt: 'Desenvolvimento Back-end e Garantia de Qualidade para plataforma de estamparia',
+      en: 'Back-end Development and Quality Assurance for custom DTF printing platform',
     },
-    category: 'fullstack',
+    categories: ['architecture'],
     featured: true,
     isPrivateRepo: true,
     summary: {
-      pt: 'Plataforma web mobile-first que substitui encomendas manuais via WhatsApp por um estúdio visual em tempo real e checkout integrado para vestuário e impressão DTF por metro linear.',
-      en: 'Mobile-first web platform replacing manual WhatsApp orders with a real-time visual studio and integrated checkout for custom apparel and linear-meter DTF printing.',
+      pt: 'Atuação focada no desenvolvimento Back-end, modelagem relacional e garantia de qualidade da plataforma que substitui encomendas manuais via WhatsApp por pedidos estruturados de vestuário e impressão DTF por metro linear.',
+      en: 'Focused on Back-end development, relational modeling, and quality assurance for a platform replacing manual WhatsApp orders with structured custom apparel and linear-meter DTF printing workflows.',
     },
     challenge: {
-      pt: 'Estamparias enfrentavam retrabalho constante, falta de padronização nas artes enviadas por clientes e erros de proporção na produção de pedidos em lote e rolos DTF.',
-      en: 'Printing shops faced constant rework, unstandardized customer artwork, and proportion errors when producing bulk orders and linear DTF rolls.',
+      pt: 'Estruturar regras complexas de precificação dinâmica, pedidos em lote, cálculo de dimensões de rolo DTF (57cm × 100cm) e armazenamento seguro de artes em alta resolução sem falhas de integridade.',
+      en: 'Structuring complex dynamic pricing rules, bulk orders, linear DTF roll dimensions (57cm × 100cm), and reliable high-resolution artwork storage without data integrity issues.',
     },
     solution: {
-      pt: 'Arquitetura full-stack com estúdio gráfico interativo (frente/costas e modo rolo 57cm x 100cm), precificação dinâmica, checkout completo e geração automática de pacotes .ZIP com especificações técnicas para produção.',
-      en: 'Full-stack architecture featuring an interactive graphic studio (front/back and 57cm x 100cm roll mode), dynamic pricing, integrated checkout, and automated .ZIP production packages.',
+      pt: 'Construção da API RESTful em Node.js, NestJS e Prisma com PostgreSQL, integração com Google Cloud Storage para gestão de arquivos de produção e validação rigorosa de requisitos e fluxos.',
+      en: 'Built a RESTful API using Node.js, NestJS, and Prisma with PostgreSQL, integrated Google Cloud Storage for production file management, and enforced strict requirements and flow validation.',
     },
     highlights: {
       pt: [
-        'Estúdio interativo com validação de resolução, limites físicos de impressão e precificação dinâmica',
-        'Modalidade exclusiva de compra por metro linear (57cm × 100cm) com distribuição livre de estampas',
-        'Painel administrativo com exportação de pacotes .ZIP contendo artes originais e coordenadas',
-        'Suporte a pedidos em lote, cálculo de frete, PIX/Cartão e funcionalidade de Refazer Pedido',
+        'Arquitetura Back-end e modelagem relacional para catálogo, pedidos em lote e impressão por metro',
+        'Integração com Google Cloud Storage para upload e organização de artes para produção',
+        'Validação de regras de negócio, precificação dinâmica e controle de qualidade das entregas',
+        'Autenticação segura com JWT/Passport e validação estrita de payloads com Zod',
       ],
       en: [
-        'Interactive studio with resolution validation, physical print boundaries, and dynamic pricing',
-        'Dedicated linear-meter mode (57cm × 100cm) for free-form multi-print layout',
-        'Admin dashboard exporting .ZIP production bundles with original artwork and coordinates',
-        'Support for bulk orders, shipping calculation, PIX/Card checkout, and One-Click Reorder',
+        'Back-end architecture and relational data modeling for catalog, bulk orders, and linear-meter printing',
+        'Google Cloud Storage integration for uploading and organizing production artwork files',
+        'Business rule validation, dynamic pricing logic, and end-to-end quality assurance',
+        'Secure JWT/Passport authentication and strict payload validation with Zod',
       ],
     },
-    technologies: ['Node.js', 'TypeScript', 'NestJS', 'Prisma', 'PostgreSQL', 'Google Cloud Storage', 'Zod'],
+    technologies: ['Node.js', 'TypeScript', 'NestJS', 'Prisma', 'PostgreSQL', 'Google Cloud Storage', 'Zod', 'QA'],
     image: '/images/nordtf-preview.png',
   },
   {
@@ -47,7 +47,7 @@ export const projects: Project[] = [
       pt: 'Ecossistema API REST + App Mobile multi-perfil para laboratórios acadêmicos',
       en: 'REST API + Multi-role Mobile App ecosystem for academic laboratories',
     },
-    category: 'fullstack',
+    categories: ['fullstack', 'desktop-mobile'],
     featured: true,
     repoUrl: 'https://github.com/Randson-Silva/AGIL',
     summary: {
@@ -86,7 +86,7 @@ export const projects: Project[] = [
       pt: 'Aplicação desktop com algoritmo gerador de turnos e validação de restrições',
       en: 'Desktop application with automated shift scheduling and constraint validation',
     },
-    category: 'desktop-mobile',
+    categories: ['desktop-mobile', 'fullstack' ],
     featured: true,
     repoUrl: 'https://github.com/pamellaneco/Projeto_Integrado1_Time1',
     summary: {
@@ -125,7 +125,7 @@ export const projects: Project[] = [
       pt: 'Serviço reutilizável de emissão e validação de certificados em PDF',
       en: 'Reusable microservice for PDF certificate issuance and verification',
     },
-    category: 'architecture',
+    categories: ['architecture'],
     featured: false,
     repoUrl: 'https://github.com/Paulo-Sergio-Oliveira/certificate-service',
     summary: {
@@ -161,7 +161,7 @@ export const projects: Project[] = [
       pt: 'Reengenharia arquitetural de sistema legado em Java com JUnit 5',
       en: 'Architectural re-engineering of a legacy Java codebase with JUnit 5',
     },
-    category: 'architecture',
+    categories: ['architecture'],
     featured: false,
     repoUrl: 'https://github.com/Paulo-Sergio-Oliveira/Refactor-2048',
     summary: {

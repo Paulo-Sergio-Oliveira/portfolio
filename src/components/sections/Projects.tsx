@@ -13,14 +13,14 @@ export function Projects() {
   const categories: { id: ProjectCategory; label: string }[] = [
     { id: 'all', label: t('Todos', 'All') },
     { id: 'fullstack', label: 'Full-Stack' },
-    { id: 'architecture', label: t('Arquitetura & Padrões', 'Architecture & Patterns') },
+    { id: 'architecture', label: t('Back-end & Arquitetura', 'Back-end & Architecture') },
     { id: 'desktop-mobile', label: 'Desktop & Mobile' },
   ];
 
   const filteredProjects =
     selectedCategory === 'all'
       ? projects
-      : projects.filter((p) => p.category === selectedCategory);
+      : projects.filter((p) => p.categories.includes(selectedCategory));
 
   return (
     <section id="projects" className="border-b border-border-subtle bg-bg-secondary py-20">

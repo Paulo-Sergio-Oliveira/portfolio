@@ -1,4 +1,4 @@
-import { BookOpen, ExternalLink } from 'lucide-react';
+import { BookOpen, ExternalLink, FileText } from 'lucide-react';
 import { publications } from '../../data/publications';
 import { useLanguage } from '../../contexts/LanguageContext';
 
@@ -61,16 +61,33 @@ export function Publications() {
                   </div>
                 </div>
 
-                {pub.artifactUrl && pub.artifactLabel && (
-                  <a
-                    href={pub.artifactUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-lg border border-border-subtle bg-bg-secondary px-3.5 py-2 text-xs font-semibold text-text-primary transition-colors hover:border-accent hover:text-accent"
-                  >
-                    <span>{pub.artifactLabel[lang]}</span>
-                    <ExternalLink className="h-3.5 w-3.5 text-accent" />
-                  </a>
+                {/* Botões de Ação: PDF + Artefatos */}
+                {(pub.pdfUrl || (pub.artifactUrl && pub.artifactLabel)) && (
+                  <div className="flex shrink-0 flex-wrap gap-2 sm:flex-col sm:items-end">
+                    {pub.pdfUrl && (
+                      <a
+                        href={pub.pdfUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-accent-hover"
+                      >
+                        <FileText className="h-3.5 w-3.5" />
+                        <span>{t('Ler Artigo (PDF)', 'Read Paper (PDF)')}</span>
+                      </a>
+                    )}
+
+                    {pub.artifactUrl && pub.artifactLabel && (
+                      <a
+                        href={pub.artifactUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-border-subtle bg-bg-secondary px-3.5 py-2 text-xs font-semibold text-text-primary transition-colors hover:border-accent hover:text-accent"
+                      >
+                        <span>{pub.artifactLabel[lang]}</span>
+                        <ExternalLink className="h-3.5 w-3.5 text-accent" />
+                      </a>
+                    )}
+                  </div>
                 )}
               </div>
             </article>
