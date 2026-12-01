@@ -1,7 +1,7 @@
 import type { SkillGroup, TimelineItem } from '../types/portfolio';
 
 export const profileData = {
-  name: 'Paulo Oliveira',
+  name: 'Paulo Sergio Oliveira',
   fullName: 'Paulo Sergio Vieira de Oliveira',
   role: {
     pt: 'Engenheiro de Software Full-Stack & Pesquisador',
@@ -12,9 +12,9 @@ export const profileData = {
     en: 'Building resilient web, mobile, and desktop systems — bridging clean architecture, requirements engineering, and empirical AI research.',
   },
   location: 'Quixadá, CE — Brasil',
-  email: 'paulo.sergio@alu.ufc.br',
+  email: 'paulosergiooliveira113@gmail.com',
   github: 'https://github.com/Paulo-Sergio-Oliveira',
-  linkedin: 'https://www.linkedin.com/in/paulo-sergio-oliveira',
+  linkedin: 'https://www.linkedin.com/in/paulo-sergio-dev',
   about: {
     pt: [
       'Sou graduando em Engenharia de Software pela Universidade Federal do Ceará (UFC – Campus Quixadá) e bolsista de Iniciação Científica (PIBIC/FUNCAP), onde investigo métricas de sustentabilidade e qualidade de código no desenvolvimento apoiado por Modelos de Linguagem (LLMs).',

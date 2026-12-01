@@ -28,7 +28,7 @@ export function Navbar() {
             <Terminal className="h-4 w-4" />
           </span>
           <span>
-            Paulo<span className="text-accent">.</span>dev
+            PSO<span className="text-accent">.</span>dev
           </span>
         </a>
 
